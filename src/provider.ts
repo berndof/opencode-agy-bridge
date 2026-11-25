@@ -589,7 +589,7 @@ function buildLanguageModel(
     const extraArgs = [...(opts.extraArgs ?? [])];
     if (prep.ephemeral) {
       // Title/summary prompts don't benefit from deep thinking; use the -low variant if any.
-      const low = spec.model.replace(/-(high|medium)$/, "-low");
+      const low = spec.model.replace(/-(high|medium|xhigh)$/, "-low");
       if (low !== spec.model && KNOWN_MODEL_IDS.has(low)) spec.model = low;
       delete spec.effort;
     }

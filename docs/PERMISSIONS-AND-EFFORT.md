@@ -33,8 +33,12 @@ Config — one OpenCode model per family, effort as variants:
 }
 ```
 
-- Families: `gemini-4-argon`, `gemini-3.8-flash`, `claude-opus-5-5`, `claude-sonnet-5-5`
-  (low/medium/high) and `gpt-oss-120b` (medium only → no variants).
+- Families: `gemini-4-neon` and `gemini-4-hydrogen` (low/medium/high/xhigh),
+  `gemini-4-carbon`, `gemini-4-argon`, `gemini-3.8-flash`, `claude-opus-5-5`,
+  `claude-sonnet-5-5` (low/medium/high) and `gpt-oss-120b` (medium only → no variants).
+- `gemini-pro-orchestrator`, `-neon` and `-argon` are full IDs with no variants.
+- Effort levels a family does not accept are ignored: agy aborts when a suffixed model id is
+  combined with a conflicting `--effort` (verified on agy 1.5.15).
 - Full ids (`gemini-4-argon-high`) keep working, so old sessions/configs don't break.
 - Title calls keep forcing `-low`.
 - **Verified:** switching variant/model mid-session resumes the same agy conversation with a

@@ -6,6 +6,7 @@ import type { AgyProviderOptions } from "./provider.js";
 export {
   KNOWN_AGY_MODELS,
   KNOWN_MODEL_IDS,
+  BASE_FAMILY_EFFORTS,
   COSMETIC_MODEL_IDS,
   isKnownModel,
   getModelName,
